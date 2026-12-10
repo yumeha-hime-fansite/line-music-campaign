@@ -5,7 +5,6 @@
 <section class="content-section more-play-teaser" aria-labelledby="more-play-teaser-title">
   <div class="teaser-card">
     <div>
-      <p class="eyebrow">MORE SUPPORT</p>
       <h2 id="more-play-teaser-title">もう少し聴いて応援してみたい人へ</h2>
       <p>
         1台での再生に慣れて、「もう少し続けてみようかな」と思ったときの参考に。

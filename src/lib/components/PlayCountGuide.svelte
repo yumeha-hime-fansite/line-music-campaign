@@ -7,7 +7,6 @@
 
 <section class="content-section count-section" aria-labelledby="count-title">
   <div class="section-heading">
-    <p class="eyebrow">CHECK</p>
     <h2 id="count-title">再生回数はここで確認できます</h2>
     <p>LINE MUSICのランキング画面にある「○○'s Top 50」で確認できます。</p>
   </div>

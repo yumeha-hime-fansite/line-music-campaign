@@ -21,7 +21,6 @@
 
 <section class="content-section faq-section" aria-labelledby="faq-title">
   <div class="section-heading">
-    <p class="eyebrow">FAQ</p>
     <h2 id="faq-title">困ったときは</h2>
     <p>気になるところだけ開いて確認できます。</p>
   </div>

@@ -10,7 +10,6 @@
 
 <section class="content-section campaign-section" aria-labelledby="campaign-title">
   <div class="section-heading">
-    <p class="eyebrow">CAMPAIGN</p>
     <h2 id="campaign-title">今回のキャンペーン</h2>
     <p><strong>{campaign.songTitle}</strong> を聴くと、今回の再生キャンペーンの応援につながります。</p>
   </div>

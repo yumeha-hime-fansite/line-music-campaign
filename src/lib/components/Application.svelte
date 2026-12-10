@@ -4,7 +4,6 @@
 
 <section class="content-section application-section" aria-labelledby="application-title">
   <div class="section-heading">
-    <p class="eyebrow">REWARD</p>
     <h2 id="application-title">個人特典を狙う場合は、最後に応募があります</h2>
     <p>今回の個人再生数プレゼントは、対象回数に届いたあと、応募フォームから申請する形です。</p>
   </div>

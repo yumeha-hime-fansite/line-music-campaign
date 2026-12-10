@@ -4,7 +4,6 @@
 
 <section class="content-section" aria-labelledby="steps-title">
   <div class="section-heading">
-    <p class="eyebrow">START HERE</p>
     <h2 id="steps-title">まず全体像だけ。参加の流れは3ステップ</h2>
     <p>細かいことはあとで大丈夫。最初に「何をすればいいか」だけ見てみよう。</p>
   </div>

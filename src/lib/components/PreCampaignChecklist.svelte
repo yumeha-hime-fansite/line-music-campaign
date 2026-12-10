@@ -27,7 +27,6 @@
 {#if visible}
   <section class="section-shell preparation-card" aria-labelledby="prep-title">
     <div class="prep-heading">
-      <p class="eyebrow">BEFORE START · 12/11 0:00</p>
       <h2 id="prep-title">キャンペーン開始までに、準備しておこう！</h2>
       <p>今のうちに確認しておくと、開始後すぐに応援できます。</p>
     </div>

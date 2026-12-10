@@ -31,7 +31,6 @@
 
 <div class="calculator-card" aria-labelledby="calculator-title">
   <div class="calculator-heading">
-    <p class="calculator-kicker">MINI CALCULATOR</p>
     <h3 id="calculator-title">今からでも、どれくらい聴ける？</h3>
     <p>
       {campaign.songTitle} を1台で流した場合の、シンプルな理論値です。
@@ -117,13 +116,6 @@
   }
 
   .calculator-heading { margin-bottom: 20px; }
-  .calculator-kicker {
-    margin: 0;
-    color: var(--lavender-dark);
-    font-size: .72rem;
-    font-weight: 900;
-    letter-spacing: .14em;
-  }
   .calculator-heading h3 {
     margin: 5px 0 7px;
     font-size: clamp(1.35rem, 5vw, 1.8rem);

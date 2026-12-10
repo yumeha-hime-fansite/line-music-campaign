@@ -43,8 +43,7 @@
   <DevelopmentBanner />
   <div class="guide-header-inner">
     <a class="guide-brand" href={`${base}/`}>
-      {campaign.artistName} <strong>「{campaign.songTitle}」</strong> 応援ガイド
-      <small>LINE MUSIC 再生キャンペーン参加ガイド</small>
+      {campaign.artistName} <strong>LINE MUSIC</strong> 再生キャンペーン非公式ガイド
     </a>
     <nav class="guide-tabs" aria-label="ガイド切り替え">
       <a href={`${base}/`} class:current={!more} aria-current={!more ? 'page' : undefined}>基本の参加ガイド</a>

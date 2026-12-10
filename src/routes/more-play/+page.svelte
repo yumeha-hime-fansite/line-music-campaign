@@ -27,7 +27,6 @@
 <main class="more-play-page">
   <section class="subhero section-shell" aria-labelledby="more-play-title">
     <a class="back-link" href={`${base}/`}>← 基本の参加ガイドへ</a>
-    <p class="eyebrow">MORE SUPPORT</p>
     <h1 id="more-play-title">もう少し聴いて<br /><span>応援してみたい人へ</span></h1>
     <p class="subhero-lead">
       1台での再生には慣れてきた。<br />
@@ -52,7 +51,6 @@
 
   <section class="content-section" aria-labelledby="stable-title">
     <div class="section-heading">
-      <p class="eyebrow">FIRST CHECK</p>
       <h2 id="stable-title">まずは、今の1台を安定させる</h2>
       <p>長く流していると、気づかないうちに止まっていることもあります。</p>
     </div>
@@ -76,7 +74,6 @@
 
   <section class="content-section" aria-labelledby="device-title">
     <div class="section-heading">
-      <p class="eyebrow">SPARE DEVICE</p>
       <h2 id="device-title">余っているスマホを使う方法も</h2>
       <p>
         昔使っていたAndroidやiPhoneが手元にあれば、追加の再生端末として使う方法もあります。
@@ -133,7 +130,6 @@
 
   <section class="content-section" aria-labelledby="watch-title">
     <div class="section-heading">
-      <p class="eyebrow">KEEP AN EYE</p>
       <h2 id="watch-title">長く流すなら、ときどき様子を見る</h2>
       <p>ずっと見張る必要はありませんが、途中で止まっていないかだけ確認すると安心です。</p>
     </div>
@@ -151,7 +147,6 @@
 
   <section class="content-section" aria-labelledby="emulator-title">
     <div class="section-heading">
-      <p class="eyebrow">PC / EMULATOR</p>
       <h2 id="emulator-title">PC・Androidエミュレータという方法も</h2>
       <p>
         スマホ以外では、PCからLINE MUSICを使う方法もあります。
@@ -194,7 +189,6 @@
   </section>
 
   <section class="content-section closing-section" aria-labelledby="closing-title">
-    <p class="eyebrow">AT YOUR PACE</p>
     <h2 id="closing-title">自分に合いそうなところだけ、参考に</h2>
     <p>
       今使っているスマホでそのまま続けるのも十分な応援です。
@@ -455,7 +449,7 @@
     margin: 6px 0 12px;
     font-size: clamp(1.6rem, 6vw, 2.3rem);
   }
-  .closing-section > p:not(.eyebrow) { color: var(--muted); }
+  .closing-section > p { color: var(--muted); }
   .back-button {
     display: inline-flex;
     margin-top: 18px;

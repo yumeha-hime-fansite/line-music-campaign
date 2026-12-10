@@ -39,8 +39,8 @@
 </svelte:head>
 
 <main>
-  <PreCampaignChecklist />
   <Hero />
+  <PreCampaignChecklist />
   <Steps />
   <CampaignInfo />
   <BeginnerGuide />

@@ -51,7 +51,8 @@
   @media(max-width: 760px) {
     .quick-nav { display: block; }
     .quick-nav-label { font-size: .68rem; margin-bottom: 3px; }
-    .quick-nav-items { flex-wrap: nowrap; overflow-x: auto; padding: 2px 3px 4px; scrollbar-width: thin; }
+    .quick-nav-items { flex-wrap: nowrap; overflow-x: auto; padding: 2px 3px 4px; scrollbar-width: none; -ms-overflow-style: none; }
+    .quick-nav-items::-webkit-scrollbar { display: none; width: 0; height: 0; }
     .quick-nav-items a { flex: 0 0 auto; }
   }
 </style>

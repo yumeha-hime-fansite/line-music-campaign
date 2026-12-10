@@ -224,40 +224,21 @@
 <div class="sticky-cta"><div class="sticky-cta-inner"><a class="guide-switch" href={`${base}/`}>← 基本の参加ガイドへ戻る</a></div></div>
 
 <style>
-  .more-play-page { overflow: hidden; }
+  .more-play-page { overflow: clip; }
+  .subhero { padding: clamp(20px, 4vw, 32px); }
+  .subhero h1 { font-size: clamp(1.65rem, 5.6vw, 2.4rem); line-height: 1.3; letter-spacing: 0; margin: 9px 0 12px; }
 
-  .subhero {
-    position: relative;
-    padding: 54px 0 42px;
-  }
-  .subhero::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    width: 240px;
-    height: 240px;
-    top: 35px;
-    right: -120px;
-    border-radius: 50%;
-    background: #eee6fb;
-  }
   .back-link {
     display: inline-block;
-    margin-bottom: 34px;
+    margin-bottom: 10px;
     color: var(--muted);
     font-size: .86rem;
     font-weight: 800;
     text-decoration: none;
   }
-  .subhero h1 {
-    margin: 8px 0 18px;
-    font-size: clamp(2rem, 9vw, 3.55rem);
-    line-height: 1.25;
-    letter-spacing: -.02em;
-  }
   .subhero h1 span { color: var(--lavender-dark); }
   .subhero-lead { margin: 0; color: var(--muted); }
-  .subhero-soft { margin: 18px 0 0; }
+  .subhero-soft { margin: 14px 0 0; }
 
   .intro-section { padding-top: 18px; }
 

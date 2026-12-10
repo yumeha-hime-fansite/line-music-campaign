@@ -13,8 +13,7 @@
     { label: '再生回数', href: '#count-title' },
     { label: '再生のポイント', href: '#rules-title' },
     { label: '応募', href: '#application-title' },
-    { label: 'FAQ', href: '#faq-title' },
-    { label: 'もう少し応援', href: '#more-play-teaser-title' }
+    { label: 'FAQ', href: '#faq-title' }
   ];
   const moreItems = [
     { label: 'まず1台', href: '#stable-title' },

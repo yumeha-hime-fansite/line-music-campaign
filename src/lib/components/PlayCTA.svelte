@@ -22,8 +22,8 @@
   target="_blank"
   rel="noopener noreferrer"
   data-cta={placement}
-  aria-label={campaign.songUrl ? label : 'LINE MUSICを開き、夢羽ヒメのCherishを検索する'}
+  aria-label={campaign.songUrl ? label : `LINE MUSICを開き、${campaign.artistName}の${campaign.songTitle}を検索する`}
 >
   <span aria-hidden="true">♪</span>
-  <span>{campaign.songUrl ? label : 'LINE MUSICで「Cherish」を探す'}</span>
+  <span>{campaign.songUrl ? label : `LINE MUSICで「${campaign.songTitle}」を探す`}</span>
 </a>

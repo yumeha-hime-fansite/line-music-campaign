@@ -11,7 +11,7 @@
 
   <div class="safe-card">
     <ul>
-      <li>{campaign.songUrl ? 'このページのボタンから対象曲を開く' : 'LINE MUSICで「夢羽ヒメ Cherish」を検索する'}</li>
+      <li>{campaign.songUrl ? 'このページのボタンから対象曲を開く' : `LINE MUSICで「${campaign.artistName} ${campaign.songTitle}」を検索する`}</li>
       <li>LINE MUSICアプリで再生する</li>
       <li>最初から最後までフルで聴く</li>
     </ul>

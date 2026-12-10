@@ -1,6 +1,7 @@
 <script lang="ts">
   import { base } from '$app/paths';
   import { campaign } from '$lib/data/campaign';
+  import PreCampaignChecklist from '$lib/components/PreCampaignChecklist.svelte';
   import Hero from '$lib/components/Hero.svelte';
   import Steps from '$lib/components/Steps.svelte';
   import CampaignInfo from '$lib/components/CampaignInfo.svelte';
@@ -28,17 +29,18 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content={canonicalUrl} />
   {#if ogImage}
-    <meta property="og:image" content={`${ogImage}?v=20261008`} />
-    <meta property="og:image:secure_url" content={`${ogImage}?v=20261008`} />
+    <meta property="og:image" content={`${ogImage}?v=20261211`} />
+    <meta property="og:image:secure_url" content={`${ogImage}?v=20261211`} />
     <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:alt" content="夢羽ヒメ Cherish LINE MUSIC再生キャンペーン" />
+    <meta property="og:image:alt" content={`${campaign.artistName} ${campaign.songTitle} LINE MUSIC再生キャンペーン`} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content={`${ogImage}?v=20261008`} />
-    <meta name="twitter:image:alt" content="夢羽ヒメ Cherish LINE MUSIC再生キャンペーン" />
+    <meta name="twitter:image" content={`${ogImage}?v=20261211`} />
+    <meta name="twitter:image:alt" content={`${campaign.artistName} ${campaign.songTitle} LINE MUSIC再生キャンペーン`} />
   {/if}
 </svelte:head>
 
 <main>
+  <PreCampaignChecklist />
   <Hero />
   <Steps />
   <MainQuickNav />

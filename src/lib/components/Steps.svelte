@@ -21,7 +21,7 @@
       <span class="step-number">02</span>
       <div>
         <h3>ヒメさんの対象曲を再生</h3>
-        <p>{campaign.songUrl ? 'このページのボタンから対象曲を開いて、最初から最後まで聴いてみよう。' : 'LINE MUSICで「夢羽ヒメ Cherish」を検索して、最初から最後まで聴いてみよう。'}</p>
+        <p>{campaign.songUrl ? 'このページのボタンから対象曲を開いて、最初から最後まで聴いてみよう。' : `LINE MUSICで「${campaign.artistName} ${campaign.songTitle}」を検索して、最初から最後まで聴いてみよう。`}</p>
       </div>
     </li>
     <li>

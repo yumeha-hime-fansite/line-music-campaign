@@ -35,7 +35,10 @@
     {:else}
       <p class="microcopy">LINE MUSICの対象曲への直リンクは、公開後に反映します。</p>
     {/if}
-    {#if campaign.storeUrl}<a class="text-link" href={campaign.storeUrl} target="_blank" rel="noopener noreferrer">公式ストアリンク ↗</a>{/if}
+    <div class="hero-links">
+      {#if campaign.storeUrl}<a class="store-link" href={campaign.storeUrl} target="_blank" rel="noopener noreferrer">公式ストアリンク ↗</a>{/if}
+      {#if campaign.officialCampaignUrl}<a class="official-link" href={campaign.officialCampaignUrl} target="_blank" rel="noopener noreferrer">公式のキャンペーン案内を見る ↗</a>{/if}
+    </div>
   </div>
 
   <style>

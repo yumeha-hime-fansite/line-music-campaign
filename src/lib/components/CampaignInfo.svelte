@@ -30,6 +30,7 @@
             <div>
               <h3>{reward.title}</h3>
               {#if reward.description}<p>{reward.description}</p>{/if}
+              {#if reward.plays}<span class="reward-level" aria-hidden="true"><span style:width={`${Math.min(100, reward.plays / 9999 * 100)}%`}></span></span>{/if}
             </div>
           </div>
         {/each}

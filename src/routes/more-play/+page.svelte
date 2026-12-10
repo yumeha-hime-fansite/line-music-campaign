@@ -2,20 +2,12 @@
   import { base } from '$app/paths';
   import { campaign } from '$lib/data/campaign';
   import PlayCalculator from '$lib/components/PlayCalculator.svelte';
-  import CompactQuickNav from '$lib/components/CompactQuickNav.svelte';
 
   const siteOrigin = 'https://yumeha-hime-fansite.github.io';
   const canonicalUrl = `${siteOrigin}${base}/more-play/`;
   const ogImage = campaign.ogImage ? `${siteOrigin}${base}${campaign.ogImage}` : '';
   const lineMusicDeviceHelpUrl = 'https://help2.line.me/LINEMusic/?contentId=20022053&lang=ja';
 
-  const morePlayNavItems = [
-    { label: 'まず1台', href: '#stable-title' },
-    { label: '再生数の目安', href: '#calculator-section' },
-    { label: '余っている端末', href: '#device-title' },
-    { label: '止まってない？', href: '#watch-title' },
-    { label: 'PC利用', href: '#emulator-title' }
-  ];
 </script>
 
 <svelte:head>
@@ -57,13 +49,6 @@
     </div>
   </section>
 
-  <div class="sub-quick-nav section-shell">
-    <CompactQuickNav
-      label="気になるところへ"
-      ariaLabel="このページの案内"
-      items={morePlayNavItems}
-    />
-  </div>
 
   <section class="content-section" aria-labelledby="stable-title">
     <div class="section-heading">
@@ -242,6 +227,8 @@
   </footer>
 </main>
 
+<div class="sticky-cta"><div class="sticky-cta-inner"><a class="guide-switch" href={`${base}/`}>← 基本の参加ガイドへ戻る</a></div></div>
+
 <style>
   .more-play-page { overflow: hidden; }
 
@@ -305,10 +292,6 @@
   .notice-card h2 { margin: 5px 0 9px; font-size: 1.25rem; }
   .notice-card p { margin: 0; color: var(--muted); }
 
-  .sub-quick-nav {
-    margin-top: 8px;
-    margin-bottom: -24px;
-  }
 
   .check-card {
     padding: 18px;
@@ -363,10 +346,6 @@
   .reference-card h3,
   .emulator-points h3 { margin-top: 0; }
   .reference-card p { color: var(--muted); }
-  .reference-card a {
-    color: var(--lavender-dark);
-    font-weight: 800;
-  }
 
   .experience-card {
     background: linear-gradient(145deg, #f7f2fd, #fff);

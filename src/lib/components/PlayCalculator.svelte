@@ -109,9 +109,9 @@
 
 <style>
   .calculator-card {
-    padding: 22px;
+    padding: clamp(16px, 4vw, 24px);
     border: 1px solid var(--line);
-    border-radius: 26px;
+    border-radius: 20px;
     background: var(--surface);
     box-shadow: var(--shadow);
   }
@@ -164,7 +164,7 @@
     margin-bottom: 12px;
   }
   .preset-row button {
-    min-height: 38px;
+    min-height: 44px;
     padding: 6px 11px;
     border: 1px solid var(--line);
     border-radius: 999px;
@@ -202,7 +202,7 @@
     margin-top: 18px;
     padding: 22px 18px;
     border-radius: 22px;
-    background: linear-gradient(145deg, #f1e9fb, #fff);
+    background: var(--lavender-light);
     text-align: center;
   }
   .calculator-result span { color: var(--muted); font-size: .86rem; }
@@ -239,7 +239,7 @@
     outline-offset: 2px;
   }
 
-  @media (max-width: 420px) {
+  @media (max-width: 350px) {
     .quick-result { grid-template-columns: 1fr; }
   }
 

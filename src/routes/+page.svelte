@@ -13,7 +13,6 @@
   import FinalCTA from '$lib/components/FinalCTA.svelte';
   import PlayCTA from '$lib/components/PlayCTA.svelte';
   import MorePlayTeaser from '$lib/components/MorePlayTeaser.svelte';
-  import MainQuickNav from '$lib/components/MainQuickNav.svelte';
 
   const siteOrigin = 'https://yumeha-hime-fansite.github.io';
   const canonicalUrl = `${siteOrigin}${base}/`;
@@ -43,7 +42,6 @@
   <PreCampaignChecklist />
   <Hero />
   <Steps />
-  <MainQuickNav />
   <CampaignInfo />
   <BeginnerGuide />
   <PlayCountGuide />
@@ -85,5 +83,8 @@
 </main>
 
 <div class="sticky-cta">
-  <PlayCTA label="対象曲を聴く" placement="sticky-play" compact={true} />
+  <div class="sticky-cta-inner">
+    <PlayCTA label="対象曲を聴く" placement="sticky-play" compact={true} />
+    <a class="guide-switch" href={`${base}/more-play/`}>もう少し聴くガイド</a>
+  </div>
 </div>

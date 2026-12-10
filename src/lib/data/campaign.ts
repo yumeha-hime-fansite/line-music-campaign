@@ -32,10 +32,8 @@ export const campaign = {
   artistXUrl: 'https://x.com/hime_yumeha',
   applicationDeadline: '2027年1月22日 23:59',
 
-  // 画像登録後に /images/shinai_individual.jpg を設定
-  individualCampaignImage: '',
-  // 画像登録後に /images/shinai_total.jpg を設定
-  totalCampaignImage: '',
+  individualCampaignImage: '/images/shinai_individual.jpg',
+  totalCampaignImage: '/images/shinai_total.jpg',
 
   individualRewards: [
     { plays: 1_000, title: 'ジャケットデザインステッカー' },
@@ -57,5 +55,5 @@ export const campaign = {
     }
   ] satisfies Milestone[],
 
-  ogImage: ''
+  ogImage: '/images/shinai_individual.jpg'
 };

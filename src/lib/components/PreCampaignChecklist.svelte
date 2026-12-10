@@ -34,7 +34,7 @@
     <ul class="prep-list">
       <li><label><input type="checkbox" /><span><strong>LINE MUSICアプリを更新</strong><small>アプリストアで最新版か確認。</small></span></label></li>
       <li><label><input type="checkbox" /><span><strong>LINE MUSICアプリのログイン状況を確認</strong><small>アプリを開いて、ログインできているかチェック。</small></span></label></li>
-      <li><label><input type="checkbox" /><span><strong>20曲の再生を確認</strong><small>直近3か月以内に異なる20曲以上を再生し、ランキングの「お名前's Play TOP 50」が表示されるか確認。</small></span></label></li>
+      <li><label><input type="checkbox" /><span><strong>20曲の再生を確認</strong><small>直近3か月以内に異なる20曲以上を再生しておきましょう。個人プレゼントキャンペーンへの応募に必要な条件です。</small></span></label></li>
     </ul>
     <p class="friendly-note">キャンペーン対象曲の再生は、12月11日 0:00（日本時間）から。</p>
   </section>

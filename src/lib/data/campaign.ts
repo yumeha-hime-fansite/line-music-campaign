@@ -22,9 +22,8 @@ export const campaign = {
   songDurationSeconds: 300,
   songDurationProvisional: true,
 
-  // 以下3つは今回の公式リンク確認後に設定。過去の楽曲・応募先へ誤誘導しない。
-  // LINE MUSICの対象曲直リンクは公開後反映。
-  songUrl: '',
+  // 今回のLINE MUSIC対象曲・公式キャンペーン・応募先へのリンク。
+  songUrl: 'https://lin.ee/Pij6dGu',
   storeUrl: 'https://linkco.re/gGUnCa0E',
   officialCampaignUrl: 'https://x.com/ASFIDA_Records/status/2130860066056143179',
   applicationUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSefMMLt7qB22sMB8Lgyx5AO3LAnKyi39O-mgj3SYgPpOBgyyQ/viewform',

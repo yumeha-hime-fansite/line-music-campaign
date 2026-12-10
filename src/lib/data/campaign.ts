@@ -27,7 +27,7 @@ export const campaign = {
   songUrl: '',
   storeUrl: 'https://linkco.re/gGUnCa0E',
   officialCampaignUrl: 'https://x.com/ASFIDA_Records/status/2130860066056143179',
-  applicationUrl: '',
+  applicationUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSefMMLt7qB22sMB8Lgyx5AO3LAnKyi39O-mgj3SYgPpOBgyyQ/viewform',
   labelXUrl: 'https://x.com/ASFIDA_Records',
   artistXUrl: 'https://x.com/hime_yumeha',
   applicationDeadline: '2027年1月22日 23:59',

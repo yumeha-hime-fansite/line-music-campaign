@@ -40,6 +40,9 @@
   </div>
 
   {#if campaign.songDurationSeconds > 0}
+  {#if campaign.songDurationProvisional}
+    <p class="calculator-note">※楽曲の長さは仮に5分として計算しています。配信版の長さが確認でき次第、更新します。</p>
+  {/if}
   <div class="quick-result">
     <div>
       <span>この曲は1時間で</span>

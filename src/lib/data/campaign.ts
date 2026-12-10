@@ -16,12 +16,14 @@ export const campaign = {
   campaignPeriod: '2027年1月19日',
   campaignPeriodDisplay: '2026年12月11日〜2027年1月19日',
 
-  // キャンペーン時刻は日本時間。曲の長さは配信版確認後に秒数を設定する。
+  // キャンペーン時刻は日本時間。曲の長さは仮置きで5分。配信版確認後に秒数を修正する。
   campaignStartAt: '2026-12-11T00:00:00+09:00',
   campaignEndDate: '2027-01-19',
-  songDurationSeconds: 0,
+  songDurationSeconds: 300,
+  songDurationProvisional: true,
 
   // 以下3つは今回の公式リンク確認後に設定。過去の楽曲・応募先へ誤誘導しない。
+  // LINE MUSICの対象曲直リンクは公開後反映。
   songUrl: '',
   storeUrl: 'https://linkco.re/gGUnCa0E',
   officialCampaignUrl: 'https://x.com/ASFIDA_Records/status/2130860066056143179',

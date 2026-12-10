@@ -32,7 +32,7 @@ npm run dev
 - 応募資格: ASFIDARecordsと夢羽ヒメのXフォロー、公式告知ポストのRP
 - 事前準備カードは開始時刻で自動非表示
 
-公開前に、配信版のLINE MUSIC直リンクと曲の長さ（秒）、省略されていない応募フォームURL、掲載許可のある公式画像2枚（`static/images/shinai_individual.jpg`、`static/images/shinai_total.jpg`）を確認・設定してください。総再生数企画の画像に開始年の誤表記があるため、正しい期間をテキストで補足しています。
+公開前に、配信版のLINE MUSIC直リンクと曲の長さ（秒）、省略されていない応募フォームURL、掲載許可のある公式画像2枚（`static/images/shinai_individual.jpg`、`static/images/shinai_total.jpg`）を確認・設定してください。画像登録後、campaign.ts の individualCampaignImage・totalCampaignImage・ogImage に該当パスを設定してください。未登録時は空欄にして静的ビルドの404を防ぎます。総再生数企画の画像に開始年の誤表記があるため、正しい期間をテキストで補足しています。
 
 画像の掲載許可が出た場合は `static/images/` に置き、例えば次のように設定します。
 

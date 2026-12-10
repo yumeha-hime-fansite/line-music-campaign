@@ -46,7 +46,7 @@
       <span>4</span>
       <div>
         <h3>対象曲を見つける</h3>
-        <p>{campaign.songUrl ? 'このページのボタンから対象曲を開けば迷いにくいです。' : 'LINE MUSICの検索で「夢羽ヒメ Cherish」と入力して、対象曲を開きます。'}</p>
+        <p>{campaign.songUrl ? 'このページのボタンから対象曲を開けば迷いにくいです。' : `LINE MUSICの検索で「${campaign.artistName} ${campaign.songTitle}」と入力して、対象曲を開きます。`}</p>
       </div>
     </article>
 

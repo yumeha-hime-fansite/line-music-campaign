@@ -33,8 +33,9 @@
     {#if campaign.songUrl}
       <p class="microcopy">たくさん再生するのは、そのあとでもOK。</p>
     {:else}
-      <p class="microcopy">アプリで「夢羽ヒメ Cherish」と検索して、対象曲を選んでください。</p>
+      <p class="microcopy">LINE MUSICの対象曲への直リンクは、公開後に反映します。</p>
     {/if}
+    {#if campaign.storeUrl}<a class="text-link" href={campaign.storeUrl} target="_blank" rel="noopener noreferrer">公式ストアリンク ↗</a>{/if}
   </div>
 
   <style>

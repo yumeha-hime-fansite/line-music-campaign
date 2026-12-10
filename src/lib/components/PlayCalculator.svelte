@@ -15,19 +15,18 @@
   }
 
   function daysRemaining(endDate: string) {
-    const now = new Date();
-    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-    const [y, m, d] = endDate.split('-').map(Number);
-    const end = new Date(y, m - 1, d);
-    const diff = Math.floor((end.getTime() - today.getTime()) / 86400000);
+    const jstToday = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+    const startDate = campaign.campaignStartAt.slice(0, 10);
+    const firstDate = jstToday < startDate ? startDate : jstToday;
+    const diff = Math.floor((Date.parse(endDate) - Date.parse(firstDate)) / 86400000);
     return Math.max(0, diff + 1);
   }
 
   $: safeHours = clamp(Number(hoursPerDay), 0.25, 24);
   $: remainingDays = daysRemaining(campaign.campaignEndDate);
-  $: playsPerHour = Math.floor(3600 / campaign.songDurationSeconds);
-  $: playsPerDay = Math.floor((safeHours * 3600) / campaign.songDurationSeconds);
-  $: totalPlays = Math.floor((remainingDays * safeHours * 3600) / campaign.songDurationSeconds);
+  $: playsPerHour = Math.floor(3600 / Math.max(1, campaign.songDurationSeconds));
+  $: playsPerDay = Math.floor((safeHours * 3600) / Math.max(1, campaign.songDurationSeconds));
+  $: totalPlays = Math.floor((remainingDays * safeHours * 3600) / Math.max(1, campaign.songDurationSeconds));
 </script>
 
 <div class="calculator-card" aria-labelledby="calculator-title">
@@ -40,6 +39,10 @@
     </p>
   </div>
 
+  {#if campaign.songDurationSeconds > 0}
+  {#if campaign.songDurationProvisional}
+    <p class="calculator-note">※楽曲の長さは仮に5分として計算しています。配信版の長さが確認でき次第、更新します。</p>
+  {/if}
   <div class="quick-result">
     <div>
       <span>この曲は1時間で</span>
@@ -99,6 +102,9 @@
     ※曲間の処理時間、再生停止、アプリ終了、通信状態などは考慮していない単純計算です。
     実際の再生回数とはズレることがあります。
   </p>
+  {:else}
+    <p class="calculator-message">配信版の曲の長さが確認でき次第、再生回数の目安を表示します。</p>
+  {/if}
 </div>
 
 <style>

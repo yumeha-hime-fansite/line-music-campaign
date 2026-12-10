@@ -11,19 +11,24 @@
     compact?: boolean;
   } = $props();
 
-  // 対象曲への直リンクが未確認なら、過去曲には飛ばさずLINE MUSICへ誘導。
-  const fallbackUrl = 'https://music.line.me/top';
 </script>
 
-<a
-  class:compact
-  class="play-cta"
-  href={campaign.songUrl || fallbackUrl}
-  target="_blank"
-  rel="noopener noreferrer"
-  data-cta={placement}
-  aria-label={campaign.songUrl ? label : 'LINE MUSICを開き、夢羽ヒメのCherishを検索する'}
->
-  <span aria-hidden="true">♪</span>
-  <span>{campaign.songUrl ? label : 'LINE MUSICで「Cherish」を探す'}</span>
-</a>
+{#if campaign.songUrl}
+  <a
+    class:compact
+    class="play-cta"
+    href={campaign.songUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-cta={placement}
+    aria-label={label}
+  >
+    <span aria-hidden="true">♪</span>
+    <span>{label}</span>
+  </a>
+{:else}
+  <button type="button" class:compact class="play-cta disabled" disabled style="border: 0; font: inherit; font-weight: 800;">
+    <span aria-hidden="true">♪</span>
+    <span>LINE MUSICで聴く（公開後反映）</span>
+  </button>
+{/if}

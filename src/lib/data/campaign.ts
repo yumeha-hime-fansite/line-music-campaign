@@ -16,11 +16,11 @@ export const campaign = {
   campaignPeriod: '2027年1月19日',
   campaignPeriodDisplay: '2026年12月11日〜2027年1月19日',
 
-  // キャンペーン時刻は日本時間。曲の長さは仮置きで5分。配信版確認後に秒数を修正する。
+  // キャンペーン時刻は日本時間。曲の長さは配信版の4分52秒。
   campaignStartAt: '2026-12-11T00:00:00+09:00',
   campaignEndDate: '2027-01-19',
-  songDurationSeconds: 300,
-  songDurationProvisional: true,
+  songDurationSeconds: 292,
+  songDurationProvisional: false,
 
   // 今回のLINE MUSIC対象曲・公式キャンペーン・応募先へのリンク。
   songUrl: 'https://lin.ee/Pij6dGu',

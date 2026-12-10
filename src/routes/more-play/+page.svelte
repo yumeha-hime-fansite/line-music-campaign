@@ -2,20 +2,12 @@
   import { base } from '$app/paths';
   import { campaign } from '$lib/data/campaign';
   import PlayCalculator from '$lib/components/PlayCalculator.svelte';
-  import CompactQuickNav from '$lib/components/CompactQuickNav.svelte';
 
   const siteOrigin = 'https://yumeha-hime-fansite.github.io';
   const canonicalUrl = `${siteOrigin}${base}/more-play/`;
   const ogImage = campaign.ogImage ? `${siteOrigin}${base}${campaign.ogImage}` : '';
   const lineMusicDeviceHelpUrl = 'https://help2.line.me/LINEMusic/?contentId=20022053&lang=ja';
 
-  const morePlayNavItems = [
-    { label: 'まず1台', href: '#stable-title' },
-    { label: '再生数の目安', href: '#calculator-section' },
-    { label: '余っている端末', href: '#device-title' },
-    { label: '止まってない？', href: '#watch-title' },
-    { label: 'PC利用', href: '#emulator-title' }
-  ];
 </script>
 
 <svelte:head>
@@ -35,7 +27,6 @@
 <main class="more-play-page">
   <section class="subhero section-shell" aria-labelledby="more-play-title">
     <a class="back-link" href={`${base}/`}>← 基本の参加ガイドへ</a>
-    <p class="eyebrow">MORE SUPPORT</p>
     <h1 id="more-play-title">もう少し聴いて<br /><span>応援してみたい人へ</span></h1>
     <p class="subhero-lead">
       1台での再生には慣れてきた。<br />
@@ -57,17 +48,9 @@
     </div>
   </section>
 
-  <div class="sub-quick-nav section-shell">
-    <CompactQuickNav
-      label="気になるところへ"
-      ariaLabel="このページの案内"
-      items={morePlayNavItems}
-    />
-  </div>
 
   <section class="content-section" aria-labelledby="stable-title">
     <div class="section-heading">
-      <p class="eyebrow">FIRST CHECK</p>
       <h2 id="stable-title">まずは、今の1台を安定させる</h2>
       <p>長く流していると、気づかないうちに止まっていることもあります。</p>
     </div>
@@ -91,7 +74,6 @@
 
   <section class="content-section" aria-labelledby="device-title">
     <div class="section-heading">
-      <p class="eyebrow">SPARE DEVICE</p>
       <h2 id="device-title">余っているスマホを使う方法も</h2>
       <p>
         昔使っていたAndroidやiPhoneが手元にあれば、追加の再生端末として使う方法もあります。
@@ -148,7 +130,6 @@
 
   <section class="content-section" aria-labelledby="watch-title">
     <div class="section-heading">
-      <p class="eyebrow">KEEP AN EYE</p>
       <h2 id="watch-title">長く流すなら、ときどき様子を見る</h2>
       <p>ずっと見張る必要はありませんが、途中で止まっていないかだけ確認すると安心です。</p>
     </div>
@@ -166,7 +147,6 @@
 
   <section class="content-section" aria-labelledby="emulator-title">
     <div class="section-heading">
-      <p class="eyebrow">PC / EMULATOR</p>
       <h2 id="emulator-title">PC・Androidエミュレータという方法も</h2>
       <p>
         スマホ以外では、PCからLINE MUSICを使う方法もあります。
@@ -209,7 +189,6 @@
   </section>
 
   <section class="content-section closing-section" aria-labelledby="closing-title">
-    <p class="eyebrow">AT YOUR PACE</p>
     <h2 id="closing-title">自分に合いそうなところだけ、参考に</h2>
     <p>
       今使っているスマホでそのまま続けるのも十分な応援です。
@@ -242,41 +221,24 @@
   </footer>
 </main>
 
-<style>
-  .more-play-page { overflow: hidden; }
+<div class="sticky-cta"><div class="sticky-cta-inner"><a class="guide-switch" href={`${base}/`}>← 基本の参加ガイドへ戻る</a></div></div>
 
-  .subhero {
-    position: relative;
-    padding: 54px 0 42px;
-  }
-  .subhero::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    width: 240px;
-    height: 240px;
-    top: 35px;
-    right: -120px;
-    border-radius: 50%;
-    background: #eee6fb;
-  }
+<style>
+  .more-play-page { overflow: clip; }
+  .subhero { padding: clamp(20px, 4vw, 32px); }
+  .subhero h1 { font-size: clamp(1.65rem, 5.6vw, 2.4rem); line-height: 1.3; letter-spacing: 0; margin: 9px 0 12px; }
+
   .back-link {
     display: inline-block;
-    margin-bottom: 34px;
+    margin-bottom: 10px;
     color: var(--muted);
     font-size: .86rem;
     font-weight: 800;
     text-decoration: none;
   }
-  .subhero h1 {
-    margin: 8px 0 18px;
-    font-size: clamp(2rem, 9vw, 3.55rem);
-    line-height: 1.25;
-    letter-spacing: -.02em;
-  }
   .subhero h1 span { color: var(--lavender-dark); }
   .subhero-lead { margin: 0; color: var(--muted); }
-  .subhero-soft { margin: 18px 0 0; }
+  .subhero-soft { margin: 14px 0 0; }
 
   .intro-section { padding-top: 18px; }
 
@@ -305,10 +267,6 @@
   .notice-card h2 { margin: 5px 0 9px; font-size: 1.25rem; }
   .notice-card p { margin: 0; color: var(--muted); }
 
-  .sub-quick-nav {
-    margin-top: 8px;
-    margin-bottom: -24px;
-  }
 
   .check-card {
     padding: 18px;
@@ -363,10 +321,6 @@
   .reference-card h3,
   .emulator-points h3 { margin-top: 0; }
   .reference-card p { color: var(--muted); }
-  .reference-card a {
-    color: var(--lavender-dark);
-    font-weight: 800;
-  }
 
   .experience-card {
     background: linear-gradient(145deg, #f7f2fd, #fff);
@@ -476,7 +430,7 @@
     margin: 6px 0 12px;
     font-size: clamp(1.6rem, 6vw, 2.3rem);
   }
-  .closing-section > p:not(.eyebrow) { color: var(--muted); }
+  .closing-section > p { color: var(--muted); }
   .back-button {
     display: inline-flex;
     margin-top: 18px;

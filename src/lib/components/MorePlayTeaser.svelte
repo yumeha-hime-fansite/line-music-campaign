@@ -5,7 +5,6 @@
 <section class="content-section more-play-teaser" aria-labelledby="more-play-teaser-title">
   <div class="teaser-card">
     <div>
-      <p class="eyebrow">MORE SUPPORT</p>
       <h2 id="more-play-teaser-title">もう少し聴いて応援してみたい人へ</h2>
       <p>
         1台での再生に慣れて、「もう少し続けてみようかな」と思ったときの参考に。
@@ -27,8 +26,8 @@
   .teaser-card {
     padding: 24px;
     border: 1px solid var(--line);
-    border-radius: 26px;
-    background: linear-gradient(145deg, #f7f2fd, #fff);
+    border-radius: 20px;
+    background: linear-gradient(145deg, var(--lavender-light), var(--surface));
     box-shadow: var(--shadow);
   }
   .teaser-card h2 { margin: 6px 0 10px; font-size: clamp(1.35rem, 5vw, 1.8rem); line-height: 1.4; }
@@ -38,9 +37,13 @@
     align-items: center;
     gap: 8px;
     margin-top: 18px;
-    color: var(--lavender-dark);
-    font-weight: 900;
-    text-underline-offset: 4px;
+    min-height: 44px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: var(--lavender-dark);
+    color: #fff;
+    font-weight: 800;
+    text-decoration: none;
   }
   .teaser-note { margin-top: 12px !important; font-size: .78rem; }
   @media (min-width: 780px) {

@@ -4,7 +4,6 @@
 
 <section class="content-section" aria-labelledby="rules-title">
   <div class="section-heading">
-    <p class="eyebrow">PLAYBACK</p>
     <h2 id="rules-title">迷ったら、まずこの3つ</h2>
     <p>自分が普段気をつけている、シンプルな再生のしかたです。</p>
   </div>

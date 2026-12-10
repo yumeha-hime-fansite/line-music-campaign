@@ -1,7 +1,7 @@
 <script lang="ts">
   import '../app.css';
   import Clarity from '$lib/components/Clarity.svelte';
-  import DevelopmentBanner from '$lib/components/DevelopmentBanner.svelte';
+  import GuideHeader from '$lib/components/GuideHeader.svelte';
   import * as publicEnv from '$env/static/public';
 
   const env = publicEnv as Record<string, string | undefined>;
@@ -17,5 +17,5 @@
 </svelte:head>
 
 <Clarity />
-<DevelopmentBanner />
+<GuideHeader />
 {@render children()}

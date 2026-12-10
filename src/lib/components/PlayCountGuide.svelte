@@ -7,7 +7,6 @@
 
 <section class="content-section count-section" aria-labelledby="count-title">
   <div class="section-heading">
-    <p class="eyebrow">CHECK</p>
     <h2 id="count-title">再生回数はここで確認できます</h2>
     <p>LINE MUSICのランキング画面にある「○○'s Top 50」で確認できます。</p>
   </div>
@@ -72,13 +71,18 @@
   <style>
     .count-guide {
       display: grid;
-      gap: 30px;
-      margin: 30px 0;
+      gap: 12px;
+      margin: 16px 0;
     }
 
     .count-step {
       display: grid;
-      gap: 16px;
+      gap: 12px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--surface);
+      box-shadow: var(--shadow-small);
     }
 
     .count-step-heading {
@@ -94,7 +98,7 @@
       display: grid;
       place-items: center;
       border-radius: 50%;
-      background: var(--lavender-dark);
+      background: linear-gradient(135deg, #6d28d9, #8422d7);
       color: #fff;
       font-weight: 900;
     }
@@ -135,7 +139,7 @@
       padding: 18px;
       border: 1px solid var(--lavender-light);
       border-radius: 20px;
-      background: linear-gradient(145deg, #f7f2fd, #fff);
+      background: var(--surface-soft);
     }
 
     .example-label {

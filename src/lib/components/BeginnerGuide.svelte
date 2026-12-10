@@ -8,7 +8,6 @@
 
 <section id="beginner-guide" class="content-section beginner-section" aria-labelledby="beginner-title">
   <div class="section-heading">
-    <p class="eyebrow">FIRST TIME</p>
     <h2 id="beginner-title">LINE MUSICが初めての方へ</h2>
     <p>ここからは、上の3ステップを実際の操作順にもう少し詳しく見ていきます。</p>
   </div>

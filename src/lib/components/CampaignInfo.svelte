@@ -10,7 +10,6 @@
 
 <section class="content-section campaign-section" aria-labelledby="campaign-title">
   <div class="section-heading">
-    <p class="eyebrow">CAMPAIGN</p>
     <h2 id="campaign-title">今回のキャンペーン</h2>
     <p><strong>{campaign.songTitle}</strong> を聴くと、今回の再生キャンペーンの応援につながります。</p>
   </div>
@@ -30,6 +29,7 @@
             <div>
               <h3>{reward.title}</h3>
               {#if reward.description}<p>{reward.description}</p>{/if}
+              {#if reward.plays}<span class="reward-level" aria-hidden="true"><span style:width={`${Math.min(100, reward.plays / 9999 * 100)}%`}></span></span>{/if}
             </div>
           </div>
         {/each}

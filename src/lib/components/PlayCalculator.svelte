@@ -31,7 +31,6 @@
 
 <div class="calculator-card" aria-labelledby="calculator-title">
   <div class="calculator-heading">
-    <p class="calculator-kicker">MINI CALCULATOR</p>
     <h3 id="calculator-title">今からでも、どれくらい聴ける？</h3>
     <p>
       {campaign.songTitle} を1台で流した場合の、シンプルな理論値です。
@@ -109,21 +108,14 @@
 
 <style>
   .calculator-card {
-    padding: 22px;
+    padding: clamp(16px, 4vw, 24px);
     border: 1px solid var(--line);
-    border-radius: 26px;
+    border-radius: 20px;
     background: var(--surface);
     box-shadow: var(--shadow);
   }
 
   .calculator-heading { margin-bottom: 20px; }
-  .calculator-kicker {
-    margin: 0;
-    color: var(--lavender-dark);
-    font-size: .72rem;
-    font-weight: 900;
-    letter-spacing: .14em;
-  }
   .calculator-heading h3 {
     margin: 5px 0 7px;
     font-size: clamp(1.35rem, 5vw, 1.8rem);
@@ -164,7 +156,7 @@
     margin-bottom: 12px;
   }
   .preset-row button {
-    min-height: 38px;
+    min-height: 44px;
     padding: 6px 11px;
     border: 1px solid var(--line);
     border-radius: 999px;
@@ -202,7 +194,7 @@
     margin-top: 18px;
     padding: 22px 18px;
     border-radius: 22px;
-    background: linear-gradient(145deg, #f1e9fb, #fff);
+    background: var(--lavender-light);
     text-align: center;
   }
   .calculator-result span { color: var(--muted); font-size: .86rem; }
@@ -239,7 +231,7 @@
     outline-offset: 2px;
   }
 
-  @media (max-width: 420px) {
+  @media (max-width: 350px) {
     .quick-result { grid-template-columns: 1fr; }
   }
 
